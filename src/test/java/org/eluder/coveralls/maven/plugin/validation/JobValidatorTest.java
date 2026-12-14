@@ -37,6 +37,12 @@ import org.junit.jupiter.api.Test;
 class JobValidatorTest {
 
     /**
+     * Instantiates a new job validator test.
+     */
+    JobValidatorTest() {
+    }
+
+    /**
      * Missing job.
      */
     @Test

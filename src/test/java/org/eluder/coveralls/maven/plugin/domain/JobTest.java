@@ -39,6 +39,12 @@ import org.junit.jupiter.api.Test;
 class JobTest {
 
     /**
+     * Instantiates a new job test.
+     */
+    JobTest() {
+    }
+
+    /**
      * Gets the branch with remote.
      */
     @Test

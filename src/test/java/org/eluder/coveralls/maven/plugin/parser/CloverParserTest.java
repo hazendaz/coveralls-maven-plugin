@@ -46,6 +46,12 @@ import org.mockito.Mockito;
  */
 class CloverParserTest extends AbstractCoverageParserTest {
 
+    /**
+     * Instantiates a new clover parser test.
+     */
+    CloverParserTest() {
+    }
+
     @Override
     protected CoverageParser createCoverageParser(final File coverageFile, final SourceLoader sourceLoader) {
         return new CloverParser(coverageFile, sourceLoader);

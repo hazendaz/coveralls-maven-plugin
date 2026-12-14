@@ -45,6 +45,12 @@ class DirectorySourceLoaderTest {
     Path folder;
 
     /**
+     * Instantiates a new directory source loader test.
+     */
+    DirectorySourceLoaderTest() {
+    }
+
+    /**
      * Missing source file from directory.
      *
      * @throws IOException

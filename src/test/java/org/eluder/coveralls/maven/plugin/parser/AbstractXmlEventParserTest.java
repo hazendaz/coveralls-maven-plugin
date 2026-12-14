@@ -44,6 +44,12 @@ import org.mockito.Mockito;
 class AbstractXmlEventParserTest {
 
     /**
+     * Instantiates a new abstract xml event parser test.
+     */
+    AbstractXmlEventParserTest() {
+    }
+
+    /**
      * Parse malformed XML should throw ProcessingException wrapping XMLStreamException.
      *
      * @throws IOException
@@ -61,6 +67,9 @@ class AbstractXmlEventParserTest {
 
     /**
      * Parser that throws XMLStreamException from onEvent covers the XMLStreamException catch in parse().
+     *
+     * @throws IOException
+     *             the io exception
      */
     @Test
     void parseThrowsProcessingExceptionOnXmlStreamError() throws IOException {

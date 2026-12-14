@@ -61,6 +61,12 @@ class EnvironmentTest {
     ServiceSetup serviceMock;
 
     /**
+     * Instantiates a new environment test.
+     */
+    EnvironmentTest() {
+    }
+
+    /**
      * Inits the Environment.
      */
     @BeforeEach

@@ -34,6 +34,12 @@ import org.junit.jupiter.api.Test;
 class ValidationErrorTest {
 
     /**
+     * Instantiates a new validation error test.
+     */
+    ValidationErrorTest() {
+    }
+
+    /**
      * Missing level.
      */
     @Test

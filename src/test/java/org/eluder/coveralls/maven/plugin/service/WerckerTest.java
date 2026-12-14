@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class WerckerTest {
 
     /**
+     * Instantiates a new wercker test.
+     */
+    WerckerTest() {
+    }
+
+    /**
      * Env.
      *
      * @return the map

@@ -206,6 +206,12 @@ public abstract class AbstractCoverageParserTest {
         /** The sources. */
         private final List<Source> sources = new ArrayList<>();
 
+        /**
+         * Instantiates a new source collector.
+         */
+        SourceCollector() {
+        }
+
         @Override
         public void onBegin() {
             // Does nothing

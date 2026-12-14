@@ -37,6 +37,12 @@ import org.eluder.coveralls.maven.plugin.source.SourceLoader;
  */
 class JaCoCoParserTest extends AbstractCoverageParserTest {
 
+    /**
+     * Instantiates a new ja co co parser test.
+     */
+    JaCoCoParserTest() {
+    }
+
     @Override
     protected CoverageParser createCoverageParser(final File coverageFile, final SourceLoader sourceLoader) {
         return new JaCoCoParser(coverageFile, sourceLoader);

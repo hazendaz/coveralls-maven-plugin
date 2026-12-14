@@ -46,6 +46,12 @@ import org.mockito.Mockito;
  */
 class CoberturaParserTest extends AbstractCoverageParserTest {
 
+    /**
+     * Instantiates a new cobertura parser test.
+     */
+    CoberturaParserTest() {
+    }
+
     @Override
     protected CoverageParser createCoverageParser(final File coverageFile, final SourceLoader sourceLoader) {
         return new CoberturaParser(coverageFile, sourceLoader);

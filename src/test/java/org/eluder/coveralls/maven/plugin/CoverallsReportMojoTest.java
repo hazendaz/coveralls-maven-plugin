@@ -118,6 +118,12 @@ class CoverallsReportMojoTest {
     Settings settingsMock;
 
     /**
+     * Instantiates a new coveralls report mojo test.
+     */
+    CoverallsReportMojoTest() {
+    }
+
+    /**
      * Inits the Coverage Report Mojo.
      *
      * @throws IOException

@@ -26,8 +26,20 @@ package org.eluder.coverage.sample;
 
 import org.junit.jupiter.api.Test;
 
+/**
+ * The Class PartialCoverageIT.
+ */
 class PartialCoverageIT {
 
+    /**
+     * Instantiates a new partial coverage it.
+     */
+    PartialCoverageIT() {
+    }
+
+    /**
+     * Test sum.
+     */
     @Test
     void testSum() {
         new PartialCoverage().partial(false);

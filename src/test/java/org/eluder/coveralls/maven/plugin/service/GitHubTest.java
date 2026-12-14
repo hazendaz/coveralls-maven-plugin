@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class GitHubTest {
 
     /**
+     * Instantiates a new git hub test.
+     */
+    GitHubTest() {
+    }
+
+    /**
      * Env.
      *
      * @return the map

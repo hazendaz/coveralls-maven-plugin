@@ -37,6 +37,12 @@ import org.junit.jupiter.api.Test;
 class Sha521DigestInputStreamTest {
 
     /**
+     * Instantiates a new sha521 digest input stream test.
+     */
+    Sha521DigestInputStreamTest() {
+    }
+
+    /**
      * Test read.
      *
      * @throws NoSuchAlgorithmException

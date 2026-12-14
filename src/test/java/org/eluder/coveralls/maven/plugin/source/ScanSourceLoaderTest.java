@@ -46,6 +46,12 @@ class ScanSourceLoaderTest {
     Path folder;
 
     /**
+     * Instantiates a new scan source loader test.
+     */
+    ScanSourceLoaderTest() {
+    }
+
+    /**
      * Missing source file from directory.
      *
      * @throws IOException

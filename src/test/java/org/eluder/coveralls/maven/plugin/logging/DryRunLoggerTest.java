@@ -50,6 +50,12 @@ class DryRunLoggerTest {
     File coverallsFileMock;
 
     /**
+     * Instantiates a new dry run logger test.
+     */
+    DryRunLoggerTest() {
+    }
+
+    /**
      * Missing coveralls file.
      */
     @Test

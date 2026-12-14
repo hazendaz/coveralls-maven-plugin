@@ -45,6 +45,12 @@ class ExistingFilesTest {
     public Path folder;
 
     /**
+     * Instantiates a new existing files test.
+     */
+    ExistingFilesTest() {
+    }
+
+    /**
      * Adds the all for null.
      */
     @Test

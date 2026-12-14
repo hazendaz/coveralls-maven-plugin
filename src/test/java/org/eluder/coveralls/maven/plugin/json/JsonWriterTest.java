@@ -67,6 +67,12 @@ class JsonWriterTest {
     File file;
 
     /**
+     * Instantiates a new json writer test.
+     */
+    JsonWriterTest() {
+    }
+
+    /**
      * Inits the Json Writer.
      */
     @BeforeEach

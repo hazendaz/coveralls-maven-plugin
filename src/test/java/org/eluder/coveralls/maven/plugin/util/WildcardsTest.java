@@ -33,6 +33,12 @@ import org.junit.jupiter.api.Test;
 class WildcardsTest {
 
     /**
+     * Instantiates a new wildcards test.
+     */
+    WildcardsTest() {
+    }
+
+    /**
      * Matches against null.
      */
     @Test

@@ -159,6 +159,12 @@ public class TimestampParser {
      */
     private static class EpochMillisParser implements Parser {
 
+        /**
+         * Instantiates a new epoch millis parser.
+         */
+        private EpochMillisParser() {
+        }
+
         @Override
         public Instant parse(final String timestamp) {
             return Instant.ofEpochMilli(Long.parseLong(timestamp));

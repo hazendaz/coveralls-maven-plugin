@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class TravisTest {
 
     /**
+     * Instantiates a new travis test.
+     */
+    TravisTest() {
+    }
+
+    /**
      * Env.
      *
      * @return the map

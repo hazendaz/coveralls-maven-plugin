@@ -68,6 +68,12 @@ class HttpClientFactoryTest {
             .configureStaticDsl(true).build();
 
     /**
+     * Instantiates a new http client factory test.
+     */
+    HttpClientFactoryTest() {
+    }
+
+    /**
      * Simple request.
      *
      * @throws IOException

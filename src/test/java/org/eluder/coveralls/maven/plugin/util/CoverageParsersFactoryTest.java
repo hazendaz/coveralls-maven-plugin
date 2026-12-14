@@ -88,6 +88,12 @@ class CoverageParsersFactoryTest {
     private Path targetDir;
 
     /**
+     * Instantiates a new coverage parsers factory test.
+     */
+    CoverageParsersFactoryTest() {
+    }
+
+    /**
      * Inits the covreage parsers factory test.
      *
      * @throws IOException

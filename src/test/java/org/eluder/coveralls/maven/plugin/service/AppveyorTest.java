@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class AppveyorTest {
 
     /**
+     * Instantiates a new appveyor test.
+     */
+    AppveyorTest() {
+    }
+
+    /**
      * Env.
      *
      * @return the map

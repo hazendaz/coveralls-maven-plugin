@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class ShippableTest {
 
     /**
+     * Instantiates a new shippable test.
+     */
+    ShippableTest() {
+    }
+
+    /**
      * Env.
      *
      * @return the map

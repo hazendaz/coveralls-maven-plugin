@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class JenkinsTest {
 
     /**
+     * Instantiates a new jenkins test.
+     */
+    JenkinsTest() {
+    }
+
+    /**
      * Env.
      *
      * @return the map

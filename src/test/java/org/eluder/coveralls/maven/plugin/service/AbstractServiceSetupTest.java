@@ -37,6 +37,12 @@ import org.junit.jupiter.api.Test;
 class AbstractServiceSetupTest {
 
     /**
+     * Instantiates a new abstract service setup test.
+     */
+    AbstractServiceSetupTest() {
+    }
+
+    /**
      * Gets the missing property.
      */
     @Test

@@ -34,6 +34,12 @@ import org.junit.jupiter.api.Test;
 class CoverallsProxyClientTest {
 
     /**
+     * Instantiates a new coveralls proxy client test.
+     */
+    CoverallsProxyClientTest() {
+    }
+
+    /**
      * Constructor without proxy.
      */
     @Test

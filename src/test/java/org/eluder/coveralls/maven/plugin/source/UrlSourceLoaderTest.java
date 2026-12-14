@@ -46,6 +46,12 @@ class UrlSourceLoaderTest {
     public Path folder;
 
     /**
+     * Instantiates a new url source loader test.
+     */
+    UrlSourceLoaderTest() {
+    }
+
+    /**
      * Missing source file from url.
      *
      * @throws IOException

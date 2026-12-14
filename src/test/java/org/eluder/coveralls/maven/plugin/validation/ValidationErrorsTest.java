@@ -49,6 +49,12 @@ class ValidationErrorsTest {
     private Log logMock;
 
     /**
+     * Instantiates a new validation errors test.
+     */
+    ValidationErrorsTest() {
+    }
+
+    /**
      * Throw or inform with error.
      */
     @Test

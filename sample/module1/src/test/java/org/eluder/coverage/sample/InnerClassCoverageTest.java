@@ -26,13 +26,28 @@ package org.eluder.coverage.sample;
 
 import org.junit.jupiter.api.Test;
 
+/**
+ * The Class InnerClassCoverageTest.
+ */
 class InnerClassCoverageTest {
 
+    /**
+     * Instantiates a new inner class coverage test.
+     */
+    InnerClassCoverageTest() {
+    }
+
+    /**
+     * Test anonymous.
+     */
     @Test
     void testAnonymous() {
         new InnerClassCoverage().anonymous();
     }
 
+    /**
+     * Test delegate.
+     */
     @Test
     void testDelegate() {
         new InnerClassCoverage().delegate();

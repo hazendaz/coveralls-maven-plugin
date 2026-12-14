@@ -59,6 +59,12 @@ class JobLoggerTest {
     ObjectMapper jsonMapperMock;
 
     /**
+     * Instantiates a new job logger test.
+     */
+    JobLoggerTest() {
+    }
+
+    /**
      * Missing job.
      */
     @Test

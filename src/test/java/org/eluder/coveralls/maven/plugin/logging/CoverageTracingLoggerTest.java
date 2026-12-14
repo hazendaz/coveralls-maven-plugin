@@ -55,6 +55,12 @@ class CoverageTracingLoggerTest {
     SourceCallback sourceCallbackMock;
 
     /**
+     * Instantiates a new coverage tracing logger test.
+     */
+    CoverageTracingLoggerTest() {
+    }
+
+    /**
      * Constructor with null.
      */
     @Test

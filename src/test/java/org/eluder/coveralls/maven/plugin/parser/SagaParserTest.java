@@ -46,6 +46,12 @@ import org.mockito.Mockito;
  */
 class SagaParserTest extends AbstractCoverageParserTest {
 
+    /**
+     * Instantiates a new saga parser test.
+     */
+    SagaParserTest() {
+    }
+
     @Override
     protected CoverageParser createCoverageParser(final File coverageFile, final SourceLoader sourceLoader) {
         return new SagaParser(coverageFile, sourceLoader);

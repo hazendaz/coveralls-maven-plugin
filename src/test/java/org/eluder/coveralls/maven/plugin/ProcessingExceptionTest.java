@@ -36,6 +36,12 @@ class ProcessingExceptionTest {
     static final String MESSAGE = "message";
 
     /**
+     * Instantiates a new processing exception test.
+     */
+    ProcessingExceptionTest() {
+    }
+
+    /**
      * Exception.
      */
     @Test

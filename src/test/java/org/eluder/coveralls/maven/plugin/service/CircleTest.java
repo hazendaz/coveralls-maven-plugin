@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class CircleTest {
 
     /**
+     * Instantiates a new circle test.
+     */
+    CircleTest() {
+    }
+
+    /**
      * Env.
      *
      * @return the map

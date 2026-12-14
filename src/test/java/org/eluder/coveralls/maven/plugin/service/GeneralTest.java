@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class GeneralTest {
 
     /**
+     * Instantiates a new general test.
+     */
+    GeneralTest() {
+    }
+
+    /**
      * Env.
      *
      * @return the map

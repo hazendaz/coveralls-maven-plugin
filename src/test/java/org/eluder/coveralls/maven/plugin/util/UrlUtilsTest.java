@@ -39,6 +39,12 @@ import org.mockito.Mockito;
 class UrlUtilsTest {
 
     /**
+     * Instantiates a new url utils test.
+     */
+    UrlUtilsTest() {
+    }
+
+    /**
      * Creates the illegal argument exception.
      */
     @Test
@@ -84,6 +90,8 @@ class UrlUtilsTest {
      *
      * @throws MalformedURLException
      *             the malformed URL exception
+     * @throws URISyntaxException
+     *             the uri syntax exception
      */
     @Test
     void invalidUrlToUri() throws MalformedURLException, URISyntaxException {

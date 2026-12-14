@@ -45,6 +45,12 @@ class CoverallsReportMojoHarnessTest {
     private static final String TEST_POM = "src/test/resources/unit/test-pom.xml";
 
     /**
+     * Instantiates a new coveralls report mojo harness test.
+     */
+    CoverallsReportMojoHarnessTest() {
+    }
+
+    /**
      * Verify the mojo can be looked up by goal name using the testing harness.
      * <p>
      * This confirms the plugin descriptor is correctly generated and the mojo is properly registered as a Plexus

@@ -26,8 +26,20 @@ package org.eluder.coverage.sample;
 
 import org.junit.jupiter.api.Test;
 
+/**
+ * The Class SimpleCoverageTest.
+ */
 class SimpleCoverageTest {
 
+    /**
+     * Instantiates a new simple coverage test.
+     */
+    SimpleCoverageTest() {
+    }
+
+    /**
+     * Test.
+     */
     @Test
     void test() {
         new SimpleCoverage().isTested();

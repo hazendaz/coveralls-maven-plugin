@@ -75,6 +75,12 @@ class CoverallsClientTest {
     File file;
 
     /**
+     * Instantiates a new coveralls client test.
+     */
+    CoverallsClientTest() {
+    }
+
+    /**
      * Inits the Coveralls Client.
      *
      * @throws IOException

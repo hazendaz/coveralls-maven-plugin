@@ -36,6 +36,12 @@ class ValidationExceptionTest {
     private static final String MESSAGE = "message";
 
     /**
+     * Instantiates a new validation exception test.
+     */
+    ValidationExceptionTest() {
+    }
+
+    /**
      * Exception.
      */
     @Test

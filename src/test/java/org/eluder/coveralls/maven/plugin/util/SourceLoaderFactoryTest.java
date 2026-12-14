@@ -75,6 +75,12 @@ class SourceLoaderFactoryTest {
     private Path m2Sources;
 
     /**
+     * Instantiates a new source loader factory test.
+     */
+    SourceLoaderFactoryTest() {
+    }
+
+    /**
      * Inits the Source Loader Factory.
      *
      * @throws IOException

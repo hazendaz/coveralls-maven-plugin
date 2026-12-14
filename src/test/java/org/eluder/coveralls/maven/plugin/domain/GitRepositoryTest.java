@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class GitRepositoryTest {
 
     /**
+     * Instantiates a new git repository test.
+     */
+    GitRepositoryTest() {
+    }
+
+    /**
      * This tests assumes that the project resides in git repository.
      *
      * @throws IOException

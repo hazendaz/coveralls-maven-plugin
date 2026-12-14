@@ -36,6 +36,12 @@ import org.junit.jupiter.api.Test;
 class BambooTest {
 
     /**
+     * Instantiates a new bamboo test.
+     */
+    BambooTest() {
+    }
+
+    /**
      * Env.
      *
      * @return the map

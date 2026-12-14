@@ -48,6 +48,12 @@ class UniqueSourceCallbackTest {
     private SourceCallback sourceCallbackMock;
 
     /**
+     * Instantiates a new unique source callback test.
+     */
+    UniqueSourceCallbackTest() {
+    }
+
+    /**
      * On source with unique files.
      *
      * @throws NoSuchAlgorithmException

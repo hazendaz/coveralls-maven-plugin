@@ -34,6 +34,12 @@ import org.junit.jupiter.api.Test;
 class SourceTest {
 
     /**
+     * Instantiates a new source test.
+     */
+    SourceTest() {
+    }
+
+    /**
      * Test add coverage.
      */
     @Test

@@ -55,6 +55,12 @@ class MultiSourceLoaderTest {
     Source s2 = new Source("source", "{ 2 }", "849409F24F4BCAAC904F3B142447D65D");
 
     /**
+     * Instantiates a new multi source loader test.
+     */
+    MultiSourceLoaderTest() {
+    }
+
+    /**
      * Missing source.
      */
     @Test

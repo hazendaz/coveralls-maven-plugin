@@ -37,6 +37,12 @@ import org.junit.jupiter.api.Test;
 class TimestampParserTest {
 
     /**
+     * Instantiates a new timestamp parser test.
+     */
+    TimestampParserTest() {
+    }
+
+    /**
      * Invalid format.
      */
     @Test
