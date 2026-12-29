@@ -83,11 +83,13 @@ class GitHubTest {
     }
 
     /**
-     * Test get build number.
+     * Coveralls uses the service number to link to the workflow run.
      */
     @Test
-    void buildNumber() {
-        Assertions.assertEquals("1", new GitHub(this.env()).getBuildNumber());
+    void buildNumberUsesRunId() {
+        final var github = new GitHub(this.env());
+        Assertions.assertEquals("12345", github.getBuildNumber());
+        Assertions.assertEquals("1", github.getEnvironment().getProperty("github_run_number"));
     }
 
     /**

@@ -275,7 +275,7 @@ service environment will not override it.
 | `sourceEncoding` | `String` | **Default: ${project.build.sourceEncoding}**<br>Source file encoding. |
 | `serviceName` | `String` | CI service name. If not provided the supported service environments are used. |
 | `serviceJobId` | `String` | CI service job id. Currently supported only with Travis CI. If this property is set, `repoToken` is not required. If not provided the supported service environments are used. |
-| `serviceBuildNumber` | `String` | CI service build number. If not provided the supported service environments are used. |
+| `serviceBuildNumber` | `String` | CI build number, detected automatically when omitted. On GitHub Actions, the plugin uses `GITHUB_RUN_ID` so Coveralls can link to the workflow run. |
 | `serviceBuildUrl` | `String` | CI service build url. If not provided the supported service environments are used. |
 | `serviceEnvironment` | `Properties` | CI service specific environment properties. If not provided the supported service environments are used. |
 | `repoToken` | `String` | Coveralls repository token. **Do not publish this parameter unencrypted in public GitHub repositories.** |

@@ -87,7 +87,8 @@ public class GitHub extends AbstractServiceSetup {
 
     @Override
     public String getBuildNumber() {
-        return this.getProperty(GitHub.GITHUB_RUN_NUMBER);
+        // Coveralls uses service_number in the GitHub Actions run URL.
+        return this.getProperty(GitHub.GITHUB_RUN_ID);
     }
 
     @Override
