@@ -31,26 +31,25 @@ import java.util.List;
  */
 public final class CoverageFixture {
 
-    /** The java files. */
-    public static final List<List<String>> JAVA_FILES = List
-            .of(List.of("org/eluder/coverage/sample/SimpleCoverage.java", "14", "3,6", "10,11", "", ""),
-                    List.of("org/eluder/coverage/sample/InnerClassCoverage.java", "31", "3,6,9,10,12,13,16,19,22",
-                            "26,27", "", ""),
-                    List.of("org/eluder/coverage/sample/PartialCoverage.java", "14", "3,6,7,11", "9", "6", "6"));
+    /**
+     * Source lengths include the empty line after the final newline. Keep line numbers in sync with the XML reports.
+     */
+    public static final List<List<String>> JAVA_FILES = List.of(
+            List.of("org/eluder/coverage/sample/SimpleCoverage.java", "31", "11,20", "27,28", "", ""),
+            List.of("org/eluder/coverage/sample/InnerClassCoverage.java", "65", "11,18,21,22,24,25,33,44,53", "60,61",
+                    "", ""),
+            List.of("org/eluder/coverage/sample/PartialCoverage.java", "28", "11,20,21,25", "23", "20", "20"));
 
-    /** The java files it. */
-    public static final List<List<String>> JAVA_FILES_IT = List
-            .of(List.of("org/eluder/coverage/sample/SimpleCoverage.java", "14", "3,6", "10,11", "", ""),
-                    List.of("org/eluder/coverage/sample/InnerClassCoverage.java", "31", "3,6,9,10,12,13,16,19,22",
-                            "26,27", "", ""),
-                    List.of("org/eluder/coverage/sample/PartialCoverage.java", "14", "3,6,7,9,11", "", "6", "6"));
+    /** Integration tests also cover the else branch in PartialCoverage. */
+    public static final List<List<String>> JAVA_FILES_IT = List.of(JAVA_FILES.get(0), JAVA_FILES.get(1),
+            List.of("org/eluder/coverage/sample/PartialCoverage.java", "28", "11,20,21,23,25", "", "20", "20"));
 
     /** The java files clover. */
-    public static final List<List<String>> JAVA_FILES_CLOVER = List
-            .of(List.of("org/eluder/coverage/sample/SimpleCoverage.java", "14", "5,6", "9,10", "", ""),
-                    List.of("org/eluder/coverage/sample/InnerClassCoverage.java", "31", "5,6,7,9,12,15,16,21,22",
-                            "25,26", "", ""),
-                    List.of("org/eluder/coverage/sample/PartialCoverage.java", "14", "5,6,7,9", "", "6", "6"));
+    public static final List<List<String>> JAVA_FILES_CLOVER = List.of(
+            List.of("org/eluder/coverage/sample/SimpleCoverage.java", "31", "19,20", "26,27", "", ""),
+            List.of("org/eluder/coverage/sample/InnerClassCoverage.java", "65", "17,18,19,21,24,32,33,52,53", "59,60",
+                    "", ""),
+            List.of("org/eluder/coverage/sample/PartialCoverage.java", "28", "19,20,21,23", "", "20", "20"));
 
     /** The javascript files. */
     public static final List<List<String>> JAVASCRIPT_FILES = List.of(

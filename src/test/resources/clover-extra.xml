@@ -30,11 +30,11 @@
         <metrics statements="5" coveredstatements="4" conditionals="2" coveredconditionals="1" methods="2" coveredmethods="2"/>
         <package name="org.eluder.coverage.sample">
             <file name="PartialCoverage.java" path="/project/src/main/java/org/eluder/coverage/sample/PartialCoverage.java">
-                <line num="3" count="1" type="method" complexity="1" visibility="public" signature="run()"/>
-                <line num="6" count="1" type="stmt"/>
-                <line num="6" falsecount="0" truecount="1" type="cond"/>
-                <line num="7" count="1" type="stmt"/>
-                <line num="9" count="0" type="stmt"/>
+                <line num="19" count="1" type="method" complexity="2" visibility="public" signature="partial(boolean) : void"/>
+                <line num="20" count="1" type="stmt"/>
+                <line num="20" falsecount="0" truecount="1" type="cond"/>
+                <line num="21" count="1" type="stmt"/>
+                <line num="23" count="0" type="stmt"/>
             </file>
         </package>
     </project>

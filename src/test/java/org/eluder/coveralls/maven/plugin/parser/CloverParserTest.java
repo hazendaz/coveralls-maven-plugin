@@ -93,8 +93,8 @@ class CloverParserTest extends AbstractCoverageParserTest {
         Mockito.verify(callback).onSource(captor.capture());
 
         final var source = captor.getValue();
-        // cond with falsecount=0, truecount=1 → coverage=0 for line 6
-        final var condCoverage = source.getCoverage()[5]; // line 6 (0-indexed: 5)
+        // The condition on line 20 has falsecount=0 and truecount=1.
+        final var condCoverage = source.getCoverage()[20 - 1];
         Assertions.assertThat(condCoverage).isEqualTo(0);
     }
 
