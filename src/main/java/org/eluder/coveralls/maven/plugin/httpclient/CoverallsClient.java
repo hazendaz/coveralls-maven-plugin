@@ -41,6 +41,7 @@ import java.nio.file.Files;
 import java.security.Provider;
 import java.security.Security;
 import java.time.Duration;
+import java.util.zip.GZIPOutputStream;
 
 import org.eluder.coveralls.maven.plugin.ProcessingException;
 import org.eluder.coveralls.maven.plugin.domain.CoverallsResponse;
@@ -112,7 +113,7 @@ public class CoverallsClient {
     }
 
     /**
-     * Submit a coveralls json file to the API.
+     * Submit a gzip-compressed Coveralls JSON file to the API.
      *
      * @param file
      *            A coveralls report that can be submitted to the jobs API
@@ -138,9 +139,10 @@ public class CoverallsClient {
         byteStream.write(("--" + boundary + CRLF).getBytes(StandardCharsets.UTF_8));
         byteStream.write(("Content-Disposition: form-data; name=\"json_file\"; filename=\"" + FILE_NAME + "\"" + CRLF)
                 .getBytes(StandardCharsets.UTF_8));
-        byteStream
-                .write(("Content-Type: application/json;charset=UTF-8" + CRLF + CRLF).getBytes(StandardCharsets.UTF_8));
-        byteStream.write(Files.readAllBytes(filePath));
+        byteStream.write(("Content-Type: gzip/json" + CRLF + CRLF).getBytes(StandardCharsets.UTF_8));
+        try (var gzip = new GZIPOutputStream(byteStream)) {
+            Files.copy(filePath, gzip);
+        }
         byteStream.write((CRLF + "--" + boundary + "--" + CRLF).getBytes(StandardCharsets.UTF_8));
         final byte[] multipartBody = byteStream.toByteArray();
 

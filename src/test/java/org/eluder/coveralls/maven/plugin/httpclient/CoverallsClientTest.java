@@ -26,6 +26,9 @@ package org.eluder.coveralls.maven.plugin.httpclient;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.github.tomakehurst.wiremock.WireMockServer;
+import com.github.tomakehurst.wiremock.client.WireMock;
+import com.github.tomakehurst.wiremock.core.WireMockConfiguration;
 
 import java.io.BufferedReader;
 import java.io.ByteArrayInputStream;
@@ -38,6 +41,7 @@ import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.zip.GZIPInputStream;
 
 import org.apache.commons.io.IOUtils;
 import org.eluder.coveralls.maven.plugin.ProcessingException;
@@ -120,6 +124,44 @@ class CoverallsClientTest {
                 .thenReturn(this.coverallsResponse(new CoverallsResponse("success", false, "")));
         final var client = new CoverallsClient("https://test.com/coveralls", this.httpClientMock, new ObjectMapper());
         Assertions.assertDoesNotThrow(() -> client.submit(this.file));
+    }
+
+    /**
+     * Checks that only the uploaded JSON attachment is compressed.
+     *
+     * @throws IOException
+     *             if reading or writing the report fails
+     * @throws InterruptedException
+     *             if the request is interrupted
+     * @throws ProcessingException
+     *             if the submission fails
+     */
+    @Test
+    void submitGzippedReport() throws IOException, InterruptedException, ProcessingException {
+        final var report = ("{\"source_files\":[{\"name\":\"Café.java\",\"coverage\":[" + "null,1,0,".repeat(4096)
+                + "1]}]}").getBytes(StandardCharsets.UTF_8);
+        Files.write(this.file.toPath(), report);
+
+        final var server = new WireMockServer(WireMockConfiguration.wireMockConfig().dynamicPort());
+        server.start();
+        try {
+            server.stubFor(WireMock.post("/jobs").willReturn(WireMock.okJson("{\"message\":\"success\"}")));
+            new CoverallsClient(server.baseUrl() + "/jobs").submit(this.file);
+
+            final var request = server.getAllServeEvents().get(0).getRequest();
+            Assertions.assertTrue(request.isMultipart());
+            final var part = request.getPart("json_file");
+            Assertions.assertNotNull(part);
+            Assertions.assertEquals("gzip/json", part.getHeader("Content-Type").firstValue());
+            final var compressed = part.getBody().asBytes();
+            Assertions.assertTrue(compressed.length < report.length);
+            try (var gzip = new GZIPInputStream(new ByteArrayInputStream(compressed))) {
+                Assertions.assertArrayEquals(report, gzip.readAllBytes());
+            }
+            Assertions.assertArrayEquals(report, Files.readAllBytes(this.file.toPath()));
+        } finally {
+            server.stop();
+        }
     }
 
     /**
