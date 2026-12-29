@@ -227,6 +227,7 @@
               <jsSrcDir>${project.basedir}/src/main/resources/</jsSrcDir>
               <jsTestSrcDir>${project.basedir}/src/test/specs</jsTestSrcDir>
               <keepServerAlive>true</keepServerAlive>
+              <customRunnerTemplate>${maven.multiModuleProjectDirectory}/sample/SpecRunner.htmltemplate</customRunnerTemplate>
               <webDriverClassName>org.openqa.selenium.htmlunit.HtmlUnitDriver</webDriverClassName>
               <webDriverCapabilities>
                 <capability>
@@ -248,7 +249,7 @@
               <dependency>
                 <groupId>org.webjars.npm</groupId>
                 <artifactId>jasmine</artifactId>
-                <version>3.10.0</version>
+                <version>3.99.0</version>
               </dependency>
             </dependencies>
           </plugin>

@@ -22,9 +22,7 @@
  * THE SOFTWARE.
  */
 (function() {
-  var Localization;
-
-  Localization = (function() {
+  window.Localization = (function() {
     function Localization(values) {
       this.values = values;
     }

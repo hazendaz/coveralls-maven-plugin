@@ -18,11 +18,16 @@ mvn -Pjacoco clean verify jacoco:report
 
 ### Saga with Jasmine (Tested Compliant to java 25)
 
-note: While it builds, it is not getting coverage as it shows no tests ran.
+Run from the sample directory. Only module1 contains JavaScript specs.
+The custom runner supports the older HtmlUnit browser embedded in Saga.
 
 ```
-mvn -Psaga clean test saga:coverage
+mvn -Psaga -pl module1 clean test saga:coverage
 ```
+
+Expect two passing specs in `module1/target/jasmine/TEST-jasmine.xml`.
+Check `module1/target/saga-coverage/total-coverage.xml` for hits in both
+the `Localization` constructor and its `byKey` method.
 
 ### Clover (Tested Compliant to java 25)
 

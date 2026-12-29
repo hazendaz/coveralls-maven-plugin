@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="$sourceEncoding$">
+  <title>Jasmine Spec Runner</title>
+  <script>
+    // Saga's older HtmlUnit lacks Error.stack and cannot parse arrow functions.
+    if (typeof new Error().stack === 'undefined') {
+      // Jasmine's callerFile() reads the third frame during initialization.
+      Error.prototype.stack = 'Error' + new Array(4).join('\n    at HtmlUnit (unknown:1:1)');
+    }
+    var consoleErrors = [];
+    window.onerror = function(message) {
+      consoleErrors.push(message);
+    };
+    function getConsoleErrors() {
+      var details = window.jsApiReporter && jsApiReporter.runDetails;
+      var failures = (details && details.failedExpectations) || [];
+      return consoleErrors.concat(failures.map(function(error) {
+        return error.message;
+      }));
+    }
+  </script>
+  $cssDependencies$
+  $javascriptDependencies$
+  <script>window.onload = jasmine.boot;</script>
+  $allScriptTags$
+</head>
+<body></body>
+</html>
